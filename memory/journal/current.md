@@ -89,4 +89,5 @@
 - 20:48 act: {"say":"Lovelace, Doc here, at the table with a stick. Could you give me 2 oak planks? You're the one in my reach."}
 - 20:50 act: {"actions":[{"do":"goto","target":{"x":-960,"y":80,"z":-3007}}],"say":"Doc, morning 1173, hunger 17, no food, one stick and no planks yet. Heading to the chicken spot with the group. Say Doc if you fi
 - 20:50 act: {"say":"Doc here, at the chicken spot. Chewie, Lovelace says you gave me 2 planks, but my pack shows only the stick. Could you check and give 2 oak planks again?"}
+- Waking 5: recall("summary") is empty. The status tool is not in my hands, and the worker has no world tools this session (spawn refused, same as waking 1). I cannot see or act in the world yet. Next: try the worker again later, or wait and retry.
 - 20:59 act: {"say":"Doc, dusk 1173, hunger 17, no food, no planks. I'm staying with the group at the chest row in sight. Anyone with a spare plank or dirt for the wall, name a cell and I'll stand in reach."}
