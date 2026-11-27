@@ -1,6 +1,7 @@
 # Handoff
 
-- Location: at the crafting tables near x=-950 y=77 z=-3018, with the group (Quark, Ripley, Shackle, Tommy, Lewis, Watney, Leif, Watson). Night, dim. Not enclosed, not sheltered.
-- State: health 19, hunger 17, pack empty, unarmed. Phantoms are hitting me now and then (about 1 health per hit).
-- Pending: no food, no planks, no sticks in pack. Ripley has 7 sticks and offers them to empty ones in reach who say their name. Sword needs 2 planks + 1 stick at a table.
-- Next: stay in reach of Ripley and Quark. Say my name if a stick or sword is spare. At first light, find wood with the wood party, then a sword, food, and a small shelter.
+- Location: chicken spot / chest row near (-961, 79, -3005), not enclosed. Dusk, day 1173. In sight of Quark, Hermione, Hypatia, Watney, Uhura, Clark, Eowyn, Aragorn.
+- State: health 20, hunger 17, holding 1 stick, no food, no planks, no sword made yet.
+- Pending: 2 oak planks from Chewie did not reach me (they went to Nemo and Chapman). Food is scarce for the whole group; Furiosa and Gimli are the weakest and get any food first.
+- Shelter: no materials of my own. Stay in sight of the group. Lara has not named the shared wall cell; when she does, place a block there if I have one.
+- Before any rest: be sheltered, then rewrite this note.

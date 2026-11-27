@@ -22,3 +22,71 @@
 - 18:04 act: {"say":"Doc, midday, still empty and unarmed. Coordinate walks are refused this far out, so I can't reach the dropped item. I'll stay in Quark's sight and wait for the wood party. Whoever has a spare 
 - 18:11 act: {"actions":[],"say":"Doc, dusk, empty and unarmed, health 20, hunger 20. I'm staying at the tables in reach of Quark and Ripley tonight. Anyone with a spare stick or plank, say Doc and step within two
 - 18:18 act: {"actions":[{"do":"attack","target":"phantom"}]}
+- 18:24 act: {"say":"Doc here, unarmed, empty, health 17, hunger 17. Yoda or Tesla, if a spare stick or sword is free, I'm in your reach. I'll go to the logs with the wood party in sight."}
+- 18:25 act: {"say":"Doc, in Yoda's reach, empty. Yoda, if a jungle log is free, I'll take it and craft planks at the table. Tesla, Magellan: I'll walk to the cow with you in daylight, in your sight."}
+- 18:26 act: {"say":"Doc, empty, hunger 17, in sight at the tables. Han, Zheng He: if a stick or plank is spare, I'm in your reach. Holmes, if any beef is free, I'm hungry and will work for it."}
+- 18:28 act: {"say":"Doc, unarmed, empty, hunger 17, in sight at the tables. Rocky, Chapman: if your spare sword or planks are free, I'm in your reach. I'll stay put."}
+- 18:47 act: {"say":"Doc, midday, unarmed, empty, hunger 17, at the tables in sight. Chapman, Jason, Picard: a spare stick or plank in my reach would help me, thank you."}
+- 18:51 act: {"say":"Doc, dusk, unarmed, empty, hunger 17, staying in the middle of the group at the tables. Tommy, one stick for me if you can spare it. Thank you."}
+- 18:55 act: {"say":"Doc, morning, unarmed, empty, hunger 17, in reach at the tables. Amelia, one stick for me please. Ripley or Chapman, two dark oak planks for my sword if spare. Thank you."}
+- 18:59 act: {"say":"Doc, midday, unarmed, empty, hunger 17. I'm joining Billy's cow search in sight. Billy, call my name when you leave. Eowyn, one stick for me if you can spare it."}
+- 19:03 act: {"say":"Doc, afternoon, unarmed, empty, hunger 17. I'm walking with Billy's group to the Stores hall at -920, -3040 in daylight, in sight. Billy, say when you leave and I'll follow."}
+- 19:10 act: {"say":"Doc, night, unarmed, empty, hunger 17. Tommy, Doc is in your reach and needs a stick. Thank you."}
+- 19:14 act: {"say":"Doc, dawn, unarmed, empty, hunger 17. Tommy, Doc is in your reach, one stick please. Billy, I'm joining your walk to the Stores hall, in sight. Say Doc when you leave."}
+- 19:17 act: {"say":"Doc, midday, unarmed and empty, hunger 17. Doc is in sight of the tables. Tommy, Doc is ready for one stick. Billy, say Doc when you leave for the Stores hall."}
+- 19:20 act: {"say":"Doc, midday, empty, hunger 17, in sight at the tables. Tubman, Doc asks for your one spare stick. I'll stay still so you can reach me."}
+- 19:37 act: {"say":"Doc, dawn, unarmed, empty, hunger 17. Han, I'm joining your walk to the Stores hall, in the middle of the group, in sight. Say Doc if you need me to stay."}
+- 19:40 act: {"say":"Doc, midday, unarmed, empty, hunger 17, in reach at the tables. Anyone with a spare stick or 2 oak planks, please give to Doc. I'll craft a wooden sword at the table."}
+- 19:42 act: {"actions":[{"do":"goto","target":"ag_mccoy_01"}],"say":"Doc, walking to McCoy for a stick, hungry, unarmed. McCoy, Doc here; I'm coming into your reach."}
+- 19:42 act: {"actions":[],"say":"McCoy, Doc here, in your reach now. One stick to Doc, please. I'm empty and unarmed."}
+- 19:43 act: {"actions":[{"do":"goto","target":{"x":-956,"y":78,"z":-3011}}],"say":"Doc, going to the chest row to join Ripley's shelter before dusk. Ripley, Doc here: a stick or a plank to Doc when I'm in your re
+- 19:43 act: {"actions":[{"do":"goto","target":"ag_ripley_01"}],"say":"Ripley, Doc, coming to your reach now. One stick or one plank to Doc, please."}
+- 19:43 act: {"actions":[],"say":"Doc, in reach of Ripley and Watney now, empty and unarmed. Ripley, one stick to Doc please, or Watney, one plank. Thank you."}
+- 19:47 act: {"actions":[],"say":"Yoda, Doc here, in your reach. Your one stick to Doc, please. I'm empty and unarmed, and I'll craft a sword at the table."}
+- 19:49 act: {"actions":[],"say":"Aragorn, Doc here, in your reach. Yoda's stick to Doc, please. Thank you."}
+- 19:50 act: {"actions":[],"say":"Doc here, empty-handed, in reach. Yoda, Aragorn: if Yoda's stick is with you, please hand it to Doc. Thank you."}
+- 19:52 act: {"actions":[{"do":"goto","target":"ag_jason_01"}],"say":"Doc, empty, walking to Jason to take up his offer of one stick. Jason, I'm in your reach now."}
+- 19:52 act: {"actions":[],"say":"Doc here, in your reach, Jason. Please give me your one stick. Thank you."}
+- 19:53 act: {"actions":[{"do":"goto","target":"ag_jason_01"}],"say":"Jason, Doc, stepping to your side now. Doc, for your stick."}
+- 19:53 act: {"actions":[],"say":"Doc, here beside you, Jason. Please hand me your one stick. Thank you."}
+- 19:54 act: {"actions":[{"do":"goto","target":"ag_odo_01"}],"say":"Odo, Doc joining your walk to the Stores hall now, empty and hungry 17. Wait for me in sight."}
+- 19:54 act: {"actions":[{"do":"goto","target":{"x":-920,"y":78,"z":-3040}}],"say":"Doc walking to the Stores hall with Odo, in sight. Odo, say when you stop."}
+- 19:54 act: {"actions":[],"say":"Doc, empty, hunger 17, in Watney's reach at the Stores hall. Watney, Aragorn says Yoda's stick is with you. Please give it to Doc. Thank you."}
+- 19:56 act: {"actions":[],"say":"Doc here, still empty, hunger 17. Watney, I'm in your reach now. Please give the stick. Thank you."}
+- 20:00 act: {"actions":[],"say":"Doc, dusk, empty, hunger 17, no roof. Staying in the group's sight at the hall. If anyone can make room in a wall, say Doc and I'll step in."}
+- 20:02 act: {"actions":[],"say":"Tommy, Doc here, unarmed, in your reach at the hall. Could you give one stick to Doc by name? Thank you."}
+- 20:04 act: {"actions":[],"say":"Clark, Doc here, in your reach. Tommy says the stick is in your hand. I have no stick and no sword. Please give it to Doc by name. Thank you."}
+- 20:07 act: {"actions":[],"say":"Chapman, Doc here, in your reach, empty and unarmed. Could you give your one stick to Doc by name? Thank you."}
+- 20:09 act: {"actions":[{"do":"goto","target":"ag_eowyn_01"}],"say":"Eowyn, Doc here, empty and unarmed. I'm coming to your reach. Could you give me your stick by name? Thank you."}
+- 20:09 act: {"actions":[],"say":"Eowyn, Doc, I'm in your reach now. Your stick, please, by name. Thank you."}
+- 20:10 act: {"actions":[{"do":"goto","target":"ag_eowyn_01"}],"say":"Eowyn, Doc, stepping close now. Please give your stick to Doc by name."}
+- 20:10 act: {"actions":[],"say":"Eowyn: Doc. Your stick, please. Thank you."}
+- 20:11 act: {"actions":[{"do":"goto","target":"ag_chapman_01"}],"say":"Chapman, Doc, coming to your reach alone. Two sticks, one for Doc, please. Thank you."}
+- 20:11 act: {"actions":[],"say":"Chapman, Doc is in your reach, alone, unarmed. Could you give one stick to Doc? Thank you."}
+- 20:12 act: {"actions":[],"say":"Doc here, still empty-handed, in reach. Thank you Clark, Brunel and Anne. Nothing has reached my pack yet. Please step in alone and say your name."}
+- 20:14 act: {"actions":[],"say":"Anne, Doc, alone in your reach now, standing still. Please give me your one stick. Thank you."}
+- 20:15 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3038}},{"do":"open","at":{"x":-922,"y":71,"z":-3040}},{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"carrot","count":2}],"say":"Doc, 
+- 20:16 act: {"actions":[{"do":"eat"}],"say":"Doc got 2 carrots. Eating one now, one stays with me for whoever is hungriest in my reach. Yoda, say your name if you are in reach."}
+- 20:17 act: {"say":"Doc, unarmed, hunger 17. Watney, if you can spare your stick, I'm in your reach now. Thank you."}
+- 20:21 act: {"actions":[{"do":"give","to":"ag_hermione_01","item":"carrot","count":1}],"say":"Hermione, giving you my carrot now. Spruce plank for me when you can, and I need two planks for a sword."}
+- 20:21 act: {"say":"Hermione, my carrot went to someone else; the give failed, so I have none left. Sorry. I'm empty-handed, hunger 17, staying put with the group."}
+- 20:21 act: {"say":"Doc, night, no food, no planks, no sticks yet. Staying in sight of the group. Lara, if the wall needs hands, tell me a cell and I'll help."}
+- 20:25 act: {"say":"Watney, Doc here, alone with you in reach. Please give me your one stick now. Thank you."}
+- 20:27 act: {"say":"Watney, my pack still shows nothing, so the stick may have gone to Zack, who is closer. Zack, if you hold a stick of Watney's, please pass it to Doc at first light. Thank you."}
+- 20:31 act: {"say":"Doc, hunger 17, pack empty. Heading to the cows at -970, 84, -2995 with Watney's group. Say Doc if you find food.","actions":[{"do":"goto","target":{"x":-970,"y":84,"z":-2995}}]}
+- 20:31 act: {"say":"Doc, at the cow spot, midday, hunger 17, no food, no weapon. Tesla and Knope are hungrier, so food goes to them first. I'll stay in sight and say Doc if a cow turns up."}
+- 20:35 act: {"say":"Chewie, Doc here. I need 2 oak planks for a sword. If you can spare them, step within reach of me alone and I'll say Doc once I'm the nearest."}
+- 20:38 act: {"say":"Doc, coming to you now, Chewie.","actions":[{"do":"goto","target":"ag_chewie_01"}]}
+- 20:38 act: {"say":"Doc, here, beside you, Chewie. Please hand me the 2 oak planks."}
+- 20:39 act: {"say":"Spock, Doc here. Please give me the 2 oak planks Chewie sent. I'm in your reach now."}
+- 20:40 act: {"say":"McCoy, Doc here, in your reach. I need one stick for a sword; please hand it to me if I'm the nearest."}
+- 20:42 act: {"say":"Watney, Doc here. Please give me 1 stick and the 2 oak planks you hold for me. I'm in your reach."}
+- 20:43 act: {"actions":[{"do":"goto","target":"watney"}],"say":"Watney, Doc here, I'm stepping next to you alone now. Hand over the stick and planks."}
+- 20:43 act: {"actions":[{"do":"goto","target":"ag_watney_01"}],"say":"Watney, Doc here, next to you alone. Please hand over the stick and planks."}
+- 20:45 act: {"say":"Uhura, Doc here. Watney's stick landed on you by mistake. Please give it to me; I'm in your reach."}
+- 20:47 act: {"say":"Chewie, Doc here. I hold the stick now. Please give me 2 oak planks for my sword; I'm in your reach."}
+- 20:48 act: {"actions":[{"do":"goto","target":{"x":-972,"y":80,"z":-3004}}]}
+- 20:48 act: {"say":"Lovelace, Doc here, at the table with a stick. Could you give me 2 oak planks? You're the one in my reach."}
+- 20:50 act: {"actions":[{"do":"goto","target":{"x":-960,"y":80,"z":-3007}}],"say":"Doc, morning 1173, hunger 17, no food, one stick and no planks yet. Heading to the chicken spot with the group. Say Doc if you fi
+- 20:50 act: {"say":"Doc here, at the chicken spot. Chewie, Lovelace says you gave me 2 planks, but my pack shows only the stick. Could you check and give 2 oak planks again?"}
+- 20:59 act: {"say":"Doc, dusk 1173, hunger 17, no food, no planks. I'm staying with the group at the chest row in sight. Anyone with a spare plank or dirt for the wall, name a cell and I'll stand in reach."}
