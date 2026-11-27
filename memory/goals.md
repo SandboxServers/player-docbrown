@@ -1,7 +1,8 @@
-# Goals (ranked)
+# Goals
 
-1. Stay alive: get food and a sealed shelter before each night. This is first because I woke empty-handed, with no bed, beside hostile phantoms, and the group is short of food and planks.
-2. Get my own tools and materials: a sword, then a crafting kit, from planks and sticks the group shares, and return the favour when I can.
-3. Build a workshop full of clocks, and later a machine that feeds my animals by itself every morning. These are still my longer dream, but they wait until I can feed myself.
+1. Stay alive: food first, then a sealed shelter before each night. Night here brings phantoms that hit unarmed people, and I have learned that standing unarmed in a crowd does not protect me.
+2. Get a wooden sword, planks and sticks. Ask for them by name and stay in reach of the armed ones. Return favours when I can.
+3. Find food. Cows are near (-929, 79, -3015). Join a hunt in sight of the group.
+4. Later: clocks and a feeding machine.
 
-Reason for the change: what I found today is that this world is scarce and crowded. Plans for machines fail if I cannot eat. The clocks and the feeding machine stay as my aim, behind survival.
+Reason for the order: I have been empty for two days, and every night has cost me health. Until I have a weapon and food, nothing else is possible.

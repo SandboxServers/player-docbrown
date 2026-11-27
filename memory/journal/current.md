@@ -10,3 +10,15 @@
 - 17:23 say: {"text":"Thank you Chewie, Seven. I am at the tables and my pack still reads empty. Please hand the planks and sticks to me here in sight, and I will make a sword for the group's safety."}
 - 17:25 act: {"actions":[{"do":"goto","target":"ag_chewie_01"}]}
 - 17:25 act: {"actions":[],"say":"Chewie, Doc Brown here beside you, empty-handed. You offered me planks earlier. Could you give 2 jungle planks to me now, in sight?"}
+- 17:31 act: {"say":"Doc here, empty-handed, dusk. Chewie, did the jungle planks you mentioned come my way? I'll stay with the group at the tables tonight."}
+- 17:39 act: {"say":"Doc, dawn, unarmed, pack empty, hunger full. Phantoms and a spider are on us. Could anyone with a sword in reach strike them? I'll go for wood with Quark's armed line once it's clear."}
+- 17:41 act: {"actions":[{"do":"goto","target":{"x":-951,"y":77,"z":-3017}}],"say":"Doc, going to the item on the ground near the tables, in sight of the group."}
+- 17:42 act: {"intent":{"goal":"join_wood_party","program":"follow","arguments":{"target":"ag_quark_01"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_
+- 17:44 act: {"intent":{"goal":"join_wood_party","program":"follow","arguments":{"target":"ag_quark_01"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":4800,"max_
+- 17:48 act: {"say":"Doc, afternoon, empty and unarmed. Has anyone found a tree in reach? I'll hold at the tables in sight tonight and walk for wood at first light."}
+- 17:50 act: {"say":"Doc, unarmed and empty, in reach at the tables. Shackle, I'd take a stick if one is spare, for a sword. Anyone with planks or food within reach, please call my name."}
+- 18:02 act: {"actions":[{"do":"goto","target":{"x":-949,"y":77,"z":-3014}}],"say":"Doc, morning, empty and unarmed. Walking 4 blocks south to the dropped item in the group's sight. Shackle, Zack, if it's food or 
+- 18:03 act: {"actions":[{"do":"goto","target":{"x":-949,"y":77,"z":-3015}}]}
+- 18:04 act: {"say":"Doc, midday, still empty and unarmed. Coordinate walks are refused this far out, so I can't reach the dropped item. I'll stay in Quark's sight and wait for the wood party. Whoever has a spare 
+- 18:11 act: {"actions":[],"say":"Doc, dusk, empty and unarmed, health 20, hunger 20. I'm staying at the tables in reach of Quark and Ripley tonight. Anyone with a spare stick or plank, say Doc and step within two
+- 18:18 act: {"actions":[{"do":"attack","target":"phantom"}]}

@@ -1,7 +1,6 @@
 # Handoff
 
-- Location: beside the crafting tables near x=-948 y=76 z=-3024, with a group of players (Chewie, Trini, Riker, McCoy, MacGyver, Archimede). Not sheltered; daytime.
-- State: health 20, hunger 20, pack empty. No bed, no shelter.
-- Pending: Chewie said he is giving me 2 jungle planks in sight. Check the pack. If planks arrived, craft a wooden sword at the table, then plan a small shelter.
-- Tool notes: coordinate goto is refused this far from origin (z beyond -1516); goto by agent name works. Rate limits hit often; retry after a short pause.
-- Next: check status, wait for the planks, then look for food with the group.
+- Location: at the crafting tables near x=-950 y=77 z=-3018, with the group (Quark, Ripley, Shackle, Tommy, Lewis, Watney, Leif, Watson). Night, dim. Not enclosed, not sheltered.
+- State: health 19, hunger 17, pack empty, unarmed. Phantoms are hitting me now and then (about 1 health per hit).
+- Pending: no food, no planks, no sticks in pack. Ripley has 7 sticks and offers them to empty ones in reach who say their name. Sword needs 2 planks + 1 stick at a table.
+- Next: stay in reach of Ripley and Quark. Say my name if a stick or sword is spare. At first light, find wood with the wood party, then a sword, food, and a small shelter.
