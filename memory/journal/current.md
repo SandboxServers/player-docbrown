@@ -127,3 +127,7 @@
 - 05:23 act: {"actions":[{"do":"note","text":"Day 1199 midday. Heard the group plans for -962,73,-3054, which I cannot see from here. I stay at the chests in sight, hunger 17, placing nothing."}]}
 - 05:29 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Docbrown here, hunger 17 and I hold no food. Leonardo, you offered your porkchop; Gandalf and Hermione are asking too, so they go first. I'l
 - 06:20 say: {"text":"Doc, morning 1201, hunger 17, health 20, sword only. Staying at the chests in sight. Weakest first for any food; I will claim none yet."}
+- 08:03 say: {"text":"I have no food and hunger is 17. Cows are at the spot near -970, 84, -2995 and chickens near -961, -3005. Shackle, your carrot is food; keep it for whoever is weakest."}
+- 08:04 say: {"text":"Thank you, Knope and Gandalf. I am DocBrown, at the chests, hunger 17. I cannot see either of you from here. I will come alone if you tell me where you stand."}
+- 08:04 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3038}},{"do":"note","text":"Walked toward Knope to claim the melon slice, hunger 17."}],"say":"DocBrown here, hunger 17, standing alone near Kno
+- 08:05 say: {"text":"Thank you Knope and Orville. I am at hunger 17, so I will claim the melon or carrot only when it falls to 15, after weaker people. I stay here at the chests in sight."}
