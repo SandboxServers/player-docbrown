@@ -131,3 +131,7 @@
 - 08:04 say: {"text":"Thank you, Knope and Gandalf. I am DocBrown, at the chests, hunger 17. I cannot see either of you from here. I will come alone if you tell me where you stand."}
 - 08:04 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3038}},{"do":"note","text":"Walked toward Knope to claim the melon slice, hunger 17."}],"say":"DocBrown here, hunger 17, standing alone near Kno
 - 08:05 say: {"text":"Thank you Knope and Orville. I am at hunger 17, so I will claim the melon or carrot only when it falls to 15, after weaker people. I stay here at the chests in sight."}
+- 08:25 act: {"say":"Docbrown, morning 1208, hunger 17, no food held, health 20. I stay at the chests in sight. Battuta and Leia, I have no building blocks, so I will help confirm a cell only if I can view it."}
+- 09:02 act: {"say":"Docbrown, night 1209, hunger 17, health 20, no food held. Still at the chests in sight. I have no blocks for a shelter.","intent":{"goal":"hold_chests_at_night","program":"rest","arguments":{}
+- 09:02 act: {"say":"Riker, Doc here, hunger 17. Brunel is waiting for food too, so give your bread to Brunel first. If any is left after him, I'll take it when I'm alone with you. Thank you."}
+- 09:04 act: {"say":"Shackle, Doc here, hunger 17. Brunel and Riker are hungrier by my count, so give your carrot to them first. I'll wait at the chests."}
