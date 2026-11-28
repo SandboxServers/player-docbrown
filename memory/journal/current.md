@@ -125,3 +125,4 @@
 - 05:14 act: {"actions":[{"do":"note","text":"Day 1198 night. Still at the chests, health 20, hunger 17. Cell -920,72,-3040 is disputed: Leif says oak planks sit there, Leia says it is open. I place nothing and ho
 - 05:15 act: {"actions":[{"do":"note","text":"Day 1199 morning. Viewed west: crowd fills the view, no open cell confirmed. I cannot say -919,72,-3040 is open."}],"say":"Doc, morning 1199. My view is full of people
 - 05:23 act: {"actions":[{"do":"note","text":"Day 1199 midday. Heard the group plans for -962,73,-3054, which I cannot see from here. I stay at the chests in sight, hunger 17, placing nothing."}]}
+- 05:29 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Docbrown here, hunger 17 and I hold no food. Leonardo, you offered your porkchop; Gandalf and Hermione are asking too, so they go first. I'l
