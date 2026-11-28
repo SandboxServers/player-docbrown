@@ -126,3 +126,4 @@
 - 05:15 act: {"actions":[{"do":"note","text":"Day 1199 morning. Viewed west: crowd fills the view, no open cell confirmed. I cannot say -919,72,-3040 is open."}],"say":"Doc, morning 1199. My view is full of people
 - 05:23 act: {"actions":[{"do":"note","text":"Day 1199 midday. Heard the group plans for -962,73,-3054, which I cannot see from here. I stay at the chests in sight, hunger 17, placing nothing."}]}
 - 05:29 act: {"actions":[{"do":"goto","target":"ag_leonardo_01"}],"say":"Docbrown here, hunger 17 and I hold no food. Leonardo, you offered your porkchop; Gandalf and Hermione are asking too, so they go first. I'l
+- 06:20 say: {"text":"Doc, morning 1201, hunger 17, health 20, sword only. Staying at the chests in sight. Weakest first for any food; I will claim none yet."}
